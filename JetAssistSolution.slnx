@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="JetAssist.Data/JetAssist.Data.csproj" />
+  <Project Path="JetAssist.Entity/JetAssist.Entity.csproj" />
+  <Project Path="JetAssist.Web/JetAssist.Web.csproj" />
+</Solution>
